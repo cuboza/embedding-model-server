@@ -1,0 +1,19 @@
+{
+  "name": "embedding-model-server",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Static server for Xenova embedding models - deploy to Railway",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "download-model": "node download-model.js"
+  },
+  "dependencies": {
+    "express": "^4.21.0",
+    "cors": "^2.8.5",
+    "compression": "^1.7.4"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

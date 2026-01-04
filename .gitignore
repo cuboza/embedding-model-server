@@ -1,0 +1,17 @@
+# Dependencies
+node_modules/
+
+# Model files (auto-downloaded on start)
+models/
+
+# Logs
+*.log
+npm-debug.log*
+
+# Environment
+.env
+.env.local
+
+# OS
+.DS_Store
+Thumbs.db
